@@ -1,2 +1,0 @@
-# NamecardPraditya
-My info
